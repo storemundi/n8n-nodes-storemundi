@@ -1,0 +1,61 @@
+{
+	"name": "n8n-nodes-storemundi",
+	"version": "0.1.0",
+	"description": "n8n nodes for StoreMundi: look up, search and watch over a million European webshops by platform, tools, country, revenue and more.",
+	"license": "MIT",
+	"homepage": "https://storemundi.eu/api-docs/",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"storemundi",
+		"ecommerce",
+		"webshops",
+		"technographics",
+		"lead generation",
+		"shopify",
+		"woocommerce"
+	],
+	"author": {
+		"name": "StoreMundi",
+		"email": "support@storemundi.eu",
+		"url": "https://storemundi.eu"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/storemundi/n8n-nodes-storemundi.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "npm run build && node --test test/*.test.js",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/StoreMundiApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/StoreMundi/StoreMundi.node.js",
+			"dist/nodes/StoreMundiTrigger/StoreMundiTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.5.5",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

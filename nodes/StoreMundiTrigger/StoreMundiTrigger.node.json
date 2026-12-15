@@ -1,0 +1,16 @@
+{
+	"node": "n8n-nodes-storemundi.storeMundiTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Sales", "Marketing & Content", "Data & Storage"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/storemundi/n8n-nodes-storemundi?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{ "url": "https://github.com/storemundi/n8n-nodes-storemundi?tab=readme-ov-file" }
+		]
+	}
+}
